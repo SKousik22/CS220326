@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Schedule — CS2203</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@300;400;500;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">
+        <span class="nav-code">CS2203</span>
+        <span class="nav-title">DSA</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="schedule.html" class="active">Schedule</a></li>
+        <li><a href="classes.html">Classes</a></li>
+        <li><a href="references.html">References</a></li>
+      </ul>
+      <button class="hamburger" id="ham" aria-label="Toggle menu">&#9776;</button>
+    </div>
+  </nav>
+
+  <div class="page-header">
+    <div class="container">
+      <p class="page-tag">CS2203</p>
+      <h1 class="page-title">Weekly Schedule</h1>
+      <p class="page-sub">Full semester plan — topics, readings, and deliverables by week.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="schedule-table-wrap">
+        <table class="schedule-table">
+          <thead>
+            <tr>
+              <th>Week</th>
+              <th>Topic</th>
+              <th>Subtopics</th>
+              <th>Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="unit-header-row">
+              <td colspan="4">Unit I — Foundations</td>
+            </tr>
+            <tr>
+              <td><span class="week-badge">W1</span></td>
+              <td>Course Introduction</td>
+              <td>Goals, overview, math prerequisites, pseudocode conventions</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td><span class="week-badge">W2</span></td>
+              <td>Algorithm Analysis</td>
+              <td>Asymptotic notation (O, Ω, Θ), best/worst/average case</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td><span class="week-badge">W3</span></td>
+              <td>Recurrences &amp; Correctness</td>
+              <td>Substitution method, master theorem, loop invariants</td>
+              <td></td>
+            </tr>
+            <tr class="unit-header-row">
+              <td colspan="4">Unit II — Linear Data Structures</td>
+            </tr>
+            <tr>
+              <td><span class="week-badge">W4</span></td>
+              <td>Arrays &amp; Strings</td>
+              <td>Dynamic arrays, string operations, two-pointer techniques</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td><span class="week-badge">W5</span></td>
+              <td>Linked Lists</td>
+              <td>Singly, doubly, circular; in-place manipulation</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td><span class="week-badge">W6</span></td>
+              <td>Stacks &amp; Queues</td>
+              <td>Implementations, monotonic stacks, deque, applications</td>
+              <td></td>
+            </tr>
+            <tr class="unit-header-row">
+              <td colspan="4">Unit III — Trees &amp; Heaps</td>
+            </tr>
+            <tr>
+              <td><span class="week-badge">W7</span></td>
+              <td>Binary Trees</td>
+              <td>Traversals, properties, reconstruction problems</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td><span class="week-badge">W8</span></td>
+              <td>Binary Search Trees</td>
+              <td>Insertions, deletions, rotations; AVL trees intro</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td><span class="week-badge">W9</span></td>
+              <td>Heaps &amp; Priority Queues</td>
+              <td>Min/max heap, heapify, heapsort, applications</td>
+              <td>Mid-semester</td>
+            </tr>
+            <tr class="unit-header-row">
+              <td colspan="4">Unit IV — Hashing &amp; Graphs</td>
+            </tr>
+            <tr>
+              <td><span class="week-badge">W10</span></td>
+              <td>Hash Tables</td>
+              <td>Hash functions, chaining, open addressing, load factor</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td><span class="week-badge">W11</span></td>
+              <td>Graph Representations</td>
+              <td>Adjacency list/matrix, BFS, DFS, topological sort</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td><span class="week-badge">W12</span></td>
+              <td>Graph Algorithms</td>
+              <td>Dijkstra, Bellman-Ford, MST (Prim, Kruskal)</td>
+              <td></td>
+            </tr>
+            <tr class="unit-header-row">
+              <td colspan="4">Unit V — Algorithm Design Paradigms</td>
+            </tr>
+            <tr>
+              <td><span class="week-badge">W13</span></td>
+              <td>Sorting Algorithms</td>
+              <td>Merge sort, quicksort, counting sort, radix sort</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td><span class="week-badge">W14</span></td>
+              <td>Greedy &amp; Divide and Conquer</td>
+              <td>Activity selection, Huffman codes, closest pair of points</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td><span class="week-badge">W15</span></td>
+              <td>Dynamic Programming</td>
+              <td>Memoization, tabulation, LCS, knapsack, edit distance</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td><span class="week-badge">W16</span></td>
+              <td>Review &amp; Advanced Topics</td>
+              <td>Amortized analysis, Union-Find, intro to NP-completeness</td>
+              <td>End-semester prep</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">&#9432; Schedule may be updated during the semester. Check back regularly.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>CS2203 &nbsp;·&nbsp; Data Structures &amp; Algorithms &nbsp;·&nbsp; Department of Computer Science</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

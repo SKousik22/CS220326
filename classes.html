@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Classes — CS2203</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@300;400;500;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">
+        <span class="nav-code">CS2203</span>
+        <span class="nav-title">DSA</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="classes.html" class="active">Classes</a></li>
+        <li><a href="references.html">References</a></li>
+      </ul>
+      <button class="hamburger" id="ham" aria-label="Toggle menu">&#9776;</button>
+    </div>
+  </nav>
+
+  <div class="page-header">
+    <div class="container">
+      <p class="page-tag">CS2203</p>
+      <h1 class="page-title">Class Materials</h1>
+      <p class="page-sub">Notes, code, and slides are uploaded here after each class.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+
+      <!-- HOW TO ADD A CLASS: Copy one .class-entry block and fill in the details.
+           For materials, add <a> tags inside the .materials-list div.
+           Use class="mat-link mat-notes" / "mat-code" / "mat-slides" as appropriate. -->
+
+      <div class="classes-list">
+
+        <!-- CLASS 1 -->
+        <div class="class-entry">
+          <div class="class-meta">
+            <span class="class-num">Class 01</span>
+            <span class="class-date">Week 1</span>
+          </div>
+          <div class="class-body">
+            <h3 class="class-topic">Course Introduction &amp; Motivation</h3>
+            <p class="class-desc">Why study DSA? Overview of the semester, pseudocode conventions, and a first look at algorithm efficiency.</p>
+            <div class="materials-list">
+              <a href="#" class="mat-link mat-slides">&#128196; Slides — Lecture 01</a>
+              <a href="#" class="mat-link mat-notes">&#128221; Notes — Introduction</a>
+              <!-- Add more materials here -->
+            </div>
+          </div>
+        </div>
+
+        <!-- CLASS 2 -->
+        <div class="class-entry">
+          <div class="class-meta">
+            <span class="class-num">Class 02</span>
+            <span class="class-date">Week 1</span>
+          </div>
+          <div class="class-body">
+            <h3 class="class-topic">Asymptotic Notation</h3>
+            <p class="class-desc">Big-O, Big-Ω, Big-Θ definitions, examples, and common mistakes. Comparing growth rates.</p>
+            <div class="materials-list">
+              <a href="#" class="mat-link mat-slides">&#128196; Slides — Lecture 02</a>
+              <a href="#" class="mat-link mat-notes">&#128221; Notes — Asymptotic Analysis</a>
+              <a href="#" class="mat-link mat-code">&#128187; Code — Growth Rate Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CLASS 3 -->
+        <div class="class-entry">
+          <div class="class-meta">
+            <span class="class-num">Class 03</span>
+            <span class="class-date">Week 2</span>
+          </div>
+          <div class="class-body">
+            <h3 class="class-topic">Recurrence Relations</h3>
+            <p class="class-desc">Substitution method, recursion trees, and the master theorem with worked examples.</p>
+            <div class="materials-list">
+              <a href="#" class="mat-link mat-slides">&#128196; Slides — Lecture 03</a>
+              <a href="#" class="mat-link mat-notes">&#128221; Notes — Recurrences</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- UPCOMING PLACEHOLDER -->
+        <div class="class-entry class-upcoming">
+          <div class="class-meta">
+            <span class="class-num">Class 04</span>
+            <span class="class-date">Week 2</span>
+          </div>
+          <div class="class-body">
+            <h3 class="class-topic">Loop Invariants &amp; Correctness</h3>
+            <p class="class-desc">Materials will be uploaded after class.</p>
+            <div class="materials-list">
+              <span class="mat-pending">&#9711; Materials coming soon</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Add more class entries below following the same pattern -->
+
+      </div>
+
+      <div class="add-hint">
+        <p>&#9432; New materials are added after each class. Bookmark this page and check back regularly.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>CS2203 &nbsp;·&nbsp; Data Structures &amp; Algorithms &nbsp;·&nbsp; Department of Computer Science</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
